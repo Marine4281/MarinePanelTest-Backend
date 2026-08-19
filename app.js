@@ -174,8 +174,8 @@ export const isAllowedOrigin = (origin) => {
   if (!origin) return true;
   const clean = normalizeDomain(origin);
   return (
-    clean === "marinepanel.online" ||
-    clean === "marinecash.online" ||
+    clean === "https://marine-panel-test-frontend.vercel.app/" ||
+    clean === "https://marine-panel-test-frontend.vercel.app" ||
     clean.endsWith(".marinepanel.online") ||
     clean.endsWith(".marinecash.online") ||
     /\.vercel\.app$/.test(clean) ||
